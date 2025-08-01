@@ -1,9 +1,9 @@
 
 # 📦 Ecommerce Analytics avec Spark & Scala
 
-Projet académique de Master 1 Intelligence Artificielle (DIT)  
-**Étudiant : Moussa Mallé**  
-**Email :** mallemoussa091@gmail.com
+Projet académique de Master1_oct24 Intelligence Artificielle (DIT)  
+**Étudiant : MANTSOUAKA MPINDOU Franck Arthur**  
+**Email :** mantsouakaarthur10@gmail.com
 
 ---
 
@@ -30,7 +30,7 @@ Objectifs :
 EcommerceAnalytics/  
 ├── data/ # Fichiers d’entrée  
 ├── output/ # Résultats finaux  
-├── src/  
+├GI── src/  
 │ └── main/  
 │ └── scala/com/ecommerce/analytics/  
 │ ├── MainApp.scala  
@@ -91,7 +91,7 @@ app {
 
 
 ```bash
-git clone https://github.com/codeangel223/DataEngineering-EcommerceAnalytics.git EcommerceAnalytics
+git clone https://github.com/Dakar2024/DataEngineering-EcommerceAnalytics.git
 cd EcommerceAnalytics
 
 ```
@@ -297,16 +297,13 @@ output/results/
 
 ## 👨‍🎓 Étudiant
 
--   **Nom** : Moussa Mallé
+-   **Nom** : MANTSOUAKA MPINDOU Franck Arthur
 
--   **Email** : [mallemoussa091@gmail.com](mailto:mallemoussa091@gmail.com)
+-   **Email** : [mantsouakaarthur10@gmail.com](mailto:mantsouakaarthur10@gmail.com)
 
 -   **Formation** : Master 1 Intelligence Artificielle – DIT
 
 
 ----------
 
-## 📄 Licence
-
-Projet académique – usage pédagogique uniquement.
 
